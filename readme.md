@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** It is example code for a 2018 blog post, not a Stream SDK. To build activity feeds with Stream, use Feeds v3: see the [Activity Feeds docs](https://getstream.io/activity-feeds/docs/node/).
+
 ## Activity Feed Node & Mongo DB
 
 Simple example of how to build a news feed with Node and MongoDB.
